@@ -1,0 +1,18 @@
+.subject-container {
+  margin-bottom: 80px;
+}
+
+.subject-title {
+  font-size: 3.5em;
+  color: #ff1493;
+  text-align: center;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.classes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}

@@ -1,0 +1,47 @@
+.lesson-card {
+  background-color: #2c2c2c;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: 150px; /* Ensure a good minimum height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.lesson-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.lesson-card h4 {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.3em;
+  color: #ff9de0;
+  margin: 0 0 10px 0;
+}
+
+.lesson-card p {
+  font-size: 1em;
+  color: #b0b0b0;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.quiz-toggle-button {
+  background-color: #ff1493;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.quiz-toggle-button:hover {
+  background-color: #c71585;
+}

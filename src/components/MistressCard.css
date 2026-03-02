@@ -1,0 +1,71 @@
+.mistress-card {
+  background-color: #2a2a2a;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #444;
+}
+
+.mistress-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(255, 20, 147, 0.2);
+}
+
+.mistress-card-image-container {
+  height: 350px;
+  overflow: hidden;
+}
+
+.mistress-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.mistress-card:hover .mistress-card-image {
+  transform: scale(1.05);
+}
+
+.mistress-card-content {
+  padding: 25px;
+  text-align: left;
+}
+
+.mistress-card-content h3 {
+  color: #ff69b4;
+  font-size: 1.8em;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.mistress-card-content h4 {
+  color: #c0c0c0;
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.mistress-card-content p {
+  color: #e0e0e0;
+  margin-bottom: 20px;
+}
+
+.mistress-card-content button {
+  width: 100%;
+  background-color: #ff1493;
+  border: none;
+  padding: 12px;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.mistress-card-content button:hover {
+  background-color: #c71585;
+}

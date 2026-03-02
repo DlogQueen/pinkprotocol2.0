@@ -1,0 +1,37 @@
+.protocol-tier {
+  background-color: #222;
+  border: 1px solid #444;
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 60px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.protocol-tier.advanced {
+  border-color: #ff1493;
+  background-color: #2a2025;
+}
+
+.protocol-tier h2 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  color: #ff69b4;
+}
+
+.protocol-tier.advanced h2 {
+  color: #ff1493;
+}
+
+.protocol-tier .tier-description {
+  font-size: 1.2em;
+  color: #b0b0b0;
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+.lessons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}

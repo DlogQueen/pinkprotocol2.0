@@ -1,0 +1,150 @@
+.profile-page {
+  padding: 30px;
+  background-color: rgba(40, 40, 40, 0.95);
+  border-radius: 15px;
+  margin: 30px auto;
+  max-width: 900px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  overflow: hidden;
+  color: #e0e0e0;
+}
+
+.cover-photo-container {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+  margin-bottom: -75px;
+  border-bottom: 3px solid #ff1493;
+}
+
+.cover-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-header {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.profile-picture {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 6px solid #222;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+}
+
+.display-name {
+  font-size: 2.8em;
+  font-style: italic;
+  color: #ff1493;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.username {
+  font-size: 1.3em;
+  color: #b0b0b0;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.verified-badge {
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.7em;
+  padding: 4px 7px;
+  margin-left: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 123, 255, 0.4);
+}
+
+.bio {
+  font-size: 1.15em;
+  color: #c0c0c0;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0 auto 25px auto;
+}
+
+.link-in-bio {
+  color: #ff69b4;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 25px;
+  display: block;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.link-in-bio:hover {
+  color: #ff1493;
+  text-decoration: underline;
+}
+
+.contact-location p {
+  margin: 7px 0;
+  color: #b0b0b0;
+  font-size: 0.95em;
+}
+
+.profile-content h3,
+.privacy-settings h3 {
+  margin-top: 40px;
+  margin-bottom: 25px;
+  font-size: 2.2em;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.content-item {
+  background-color: #3a3a3a;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  color: #ff69b4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.content-item:hover {
+  background-color: #4a4a4a;
+  transform: translateY(-5px);
+}
+
+.privacy-settings button {
+  margin-top: 20px;
+  background-color: #ff1493;
+  padding: 14px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.privacy-settings button:hover {
+  background-color: #c71585;
+  transform: translateY(-2px);
+}
